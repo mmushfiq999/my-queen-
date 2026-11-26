@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff5f6">
+<title>For Mohlarbegim ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--pink:#d94f70;--deep:#a82f51;--soft:#ffe8ed;--cream:#fffaf4;--ink:#55343d;--muted:#9c737c;--gold:#d4ad76}
+*{box-sizing:border-box}html{scroll-behaviour:smooth}body{margin:0;background:#fff7f7;color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 8% 12%,#ffe0e8 0,transparent 34%),radial-gradient(ellipse at 92% 90%,#f8e6d9 0,transparent 35%),#fff9f8}
+#sparkles{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.particle{position:absolute;bottom:-30px;color:#e5a1b1;opacity:.55;animation:floatUp linear infinite}@keyframes floatUp{to{transform:translateY(-115vh) rotate(300deg);opacity:0}}
+.topbar{position:fixed;top:12px;right:14px;z-index:20;display:flex;align-items:center;gap:8px}.lang{border:1px solid #f0cbd4;background:#fffdfd;color:#9d3d5a;border-radius:30px;padding:9px 12px;font-weight:800;font-size:12px;box-shadow:0 4px 15px #9b596015}.lang.active{background:var(--deep);color:white}
+.progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,#e58ba0,#b93358);width:0;z-index:30;transition:width .4s}
+.scene{display:none;min-height:100svh;padding:65px 15px 38px;align-items:center;justify-content:center;position:relative}.scene.active{display:flex;animation:appear .55s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card{width:min(850px,100%);padding:clamp(23px,5vw,54px);background:rgba(255,255,255,.88);border:1px solid #f2dadd;border-radius:30px;box-shadow:0 22px 75px #9a4e6014;text-align:center;position:relative;backdrop-filter:blur(8px)}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#b77e8b;font-weight:800}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600}h1{font-size:clamp(40px,8vw,74px);line-height:1.04;color:var(--deep);margin:20px 0 12px}h2{font-size:clamp(29px,6vw,47px);line-height:1.12;color:var(--deep);margin:12px 0}p{line-height:1.8}.lead{max-width:570px;margin:12px auto 25px;color:#8c6972;font-size:14px}
+.btn{border:0;border-radius:40px;padding:14px 25px;background:linear-gradient(135deg,#df6683,#b83258);color:white;font-weight:800;box-shadow:0 9px 23px #c84c6b33;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 13px 25px #c84c6b44}.btn.light{background:#fff;color:#a83d5b;border:1px solid #f0cbd3;box-shadow:none}
+.row{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:23px}.heart{font-size:34px;color:var(--pink);animation:beat 1.3s infinite}@keyframes beat{50%{transform:scale(1.16)}}
+.ornament{font-size:clamp(32px,7vw,50px);margin:20px}.script{font-family:'Playfair Display';font-style:italic;color:#b34a65}.tiny{font-size:10px;color:#b18a91;letter-spacing:1px;margin-top:20px}
+.meterbox{width:min(350px,95%);margin:15px auto 0}.gauge{height:170px;position:relative;overflow:hidden}.gauge:before{content:"";position:absolute;width:300px;height:300px;left:50%;top:0;transform:translateX(-50%);border-radius:50%;background:conic-gradient(from 270deg,#f7dce2 0 36deg,#efb6c2 36deg 72deg,#e98ba0 72deg 108deg,#d95b79 108deg 144deg,#b9365a 144deg 180deg,transparent 180deg);mask:radial-gradient(circle,transparent 0 58%,#000 59% 72%,transparent 73%)}.needle{position:absolute;bottom:3px;left:50%;height:116px;width:3px;background:#754451;transform-origin:bottom;transform:rotate(-90deg);transition:transform .8s;z-index:2}.needle:after{content:"";position:absolute;top:-5px;left:-3px;width:9px;height:9px;border-radius:50%;background:#754451}.score{font:40px 'Playfair Display';color:var(--deep);margin:5px}
+input[type=range]{width:90%;accent-color:#c74464}.feedback{min-height:25px;color:#a14b63;font-weight:700;font-size:13px;margin:12px}
+.quiz{max-width:600px;margin:20px auto;text-align:left}.q{padding:17px;margin:12px 0;border:1px solid #f0dce0;border-radius:17px;background:#fffafb}.q strong{display:block;margin-bottom:12px;color:#704753;font-size:14px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:8px}.answer{padding:11px;border:1px solid #efd5db;border-radius:12px;background:white;color:#76535c;text-align:left;font-size:12px;transition:.2s}.answer:hover{border-color:#d96a84;background:#fff2f5}.answer.selected{background:#ffe2e9;border-color:#ce5875;color:#9d294b;font-weight:800}.answer.correct{background:#e8f5eb;border-color:#9bc6a4;color:#32633c}.answer.wrong{background:#fff0ef;border-color:#e7a6a0;color:#a34b48}
+.result{background:#fff4f5;border:1px dashed #e4a6b4;border-radius:20px;padding:20px;margin:20px auto;max-width:540px}
+.gifts{display:flex;justify-content:center;gap:clamp(12px,5vw,40px);flex-wrap:wrap;margin:30px 0}.gift{border:0;background:transparent;color:#995065;min-width:90px}.gift:hover{transform:translateY(-7px) rotate(-3deg)}.giftbox{position:relative;width:83px;height:70px;margin:16px auto 12px;background:#9bd0dc;border:2px solid #77b7c5;border-radius:5px;box-shadow:0 8px 15px #6a9dab30;transition:.3s}.giftbox:before{content:"";position:absolute;left:30px;top:0;width:17px;height:70px;background:#f5b6c5}.giftbox:after{content:"";position:absolute;left:-5px;top:-12px;width:89px;height:17px;background:#f1a5b7;border:2px solid #dc8da1;border-radius:5px}.bow{position:absolute;z-index:2;left:25px;top:-28px;width:35px;height:22px;border:6px solid #dc8da1;border-radius:80% 20% 80% 20%;transform:rotate(20deg)}
+.bouquet{font-size:clamp(100px,22vw,165px);line-height:1.1;margin:16px;filter:drop-shadow(0 12px 10px #a9475822)}.quotes{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:600px;margin:24px auto}.quote{background:#fff9f3;border:1px solid #f0dfd9;border-radius:16px;padding:14px;font:italic 14px 'Playfair Display';color:#8e5967}.quote:nth-child(2){transform:rotate(1deg)}.quote:nth-child(3){transform:rotate(-1deg)}
+.memory{max-width:600px;margin:22px auto;padding:15px;background:#fffdfb;border:1px solid #f0e3df;box-shadow:0 15px 32px #8c606016}.photos{display:grid;grid-template-columns:1.1fr 1fr;gap:11px}.photo{min-height:145px;background:linear-gradient(145deg,#fae9e8,#f7f0e5);border:7px solid white;box-shadow:0 2px 9px #7a50501b;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#b17c83;font-size:12px}.photo:first-child{grid-row:span 2;min-height:300px}.photo img{width:100%;height:100%;min-height:inherit;object-fit:cover}.upload{display:inline-block;margin:13px;color:#a94b63;text-decoration:underline;font-size:12px;cursor:pointer}
+.letter{max-width:630px;margin:22px auto;background:repeating-linear-gradient(#fffaf0 0,#fffaf0 31px,#e9d9c6 32px);border:1px solid #ebdcc9;padding:25px;text-align:left;box-shadow:0 12px 28px #9a6d5520}.letter h3{text-align:center;color:#bd4963;font-size:28px;margin:0 0 15px}.letter p{font:14px/2.25 'Playfair Display';margin:0 0 9px;color:#694d4b}.sign{text-align:right;font:italic 25px 'Playfair Display';color:#ad3c5b;margin-top:20px}
+.finalname{font:italic clamp(38px,8vw,68px)/1.15 'Playfair Display';color:var(--deep);text-shadow:2px 3px #f8dfe4;margin:25px 0}
+@media(max-width:520px){.card{border-radius:23px;padding:26px 17px}.answers{grid-template-columns:1fr}.quotes{gap:8px}.quote{font-size:12px;padding:10px}.letter{padding:18px 14px}.letter p{font-size:13px}.photo{min-height:115px}.photo:first-child{min-height:240px}}
+</style></head>
+<body>
+<div class="bg"></div><div id="sparkles"></div><div class="progress" id="progress"></div>
+<div class="topbar"><button class="lang active" id="uz" onclick="setLang('uz')">UZ</button><button class="lang" id="en" onclick="setLang('en')">EN</button></div>
+
+<section class="scene active" id="s0"><main class="card">
+<div class="kicker" data-i="welcomeK">Siz uchun maxsus tayyorlandi</div><div class="heart">♡</div>
+<h1>Mohlarbegim<br><span style="font-size:.72em">Mahmudxonova</span></h1>
+<p class="lead" data-i="welcomeP">Bu oddiy sahifa emas — kichik syurprizlar, qiziqarli savollar, sovg‘alar va samimiy tilaklardan iborat maxsus sayohat.</p>
+<div class="ornament">🌷 🦋 🌷</div><p class="script" data-i="welcomeQ">Tayyormisiz? Unda boshladik...</p>
+<div class="row"><button class="btn" onclick="go(1)" data-i="start">Sayohatni boshlash ♡</button></div>
+<div class="tiny">A LITTLE SURPRISE · MADE WITH CARE</div>
+</main></section>
+
+<section class="scene" id="s1"><main class="card">
+<div class="kicker" data-i="meterK">01 · Mehr o‘lchagichi</div><div class="ornament" id="face">૮ ˶ᵔ ᵕ ᵔ˶ ა</div>
+<h2 data-i="meterTitle">Sizning mehr darajangiz qanday?</h2><p class="lead" data-i="meterP">Slayderni suring va mehr ko‘rsatkichini ko‘taring!</p>
+<div class="meterbox"><div class="score" id="score">0%</div><div class="gauge"><div class="needle" id="needle"></div></div><input type="range" min="0" max="100" value="0" id="range" oninput="meter(this.value)"></div>
+<div class="feedback" id="meterMsg" data-i="meterHint">Boshlash uchun slayderni o‘ngga suring ♡</div>
+<div class="row"><button class="btn" onclick="maxMeter()" data-i="meterBtn">Natijani ko‘rish</button><button class="btn light" onclick="go(2)" data-i="skip">Keyingi</button></div>
+</main></section>
+
+<section class="scene" id="s2"><main class="card">
+<div class="kicker" data-i="quizK">02 · Qiziqarli mini-viktorina</div><h2 data-i="quizTitle">Kichik “this or that” sinovi!</h2><p class="lead" data-i="quizP">Har bir savolda o‘zingizga yoqqan javobni tanlang. Bu yerda noto‘g‘ri javob yo‘q!</p>
+<div class="quiz" id="quiz"></div><div class="feedback" id="quizMsg" data-i="quizHint">Barcha savollarga javob bering.</div>
+<div class="row"><button class="btn" onclick="submitQuiz()" data-i="quizBtn">Javoblarni tekshirish</button></div>
+</main></section>
+
+<section class="scene" id="s3"><main class="card">
+<div class="kicker" data-i="resultK">03 · Sizning natijangiz</div><div class="ornament">🏆✨</div><h2 data-i="resultTitle">Ajoyib tanlovlar!</h2>
+<div class="result"><div style="font:42px 'Playfair Display';color:#b83258" id="quizScore">0/5</div><p id="resultText" data-i="resultP">Sizning javoblaringiz juda o‘ziga xos!</p></div>
+<p class="script" data-i="resultQuote">Har bir inson o‘ziga xos — aynan shu uni betakror qiladi.</p>
+<div class="row"><button class="btn" onclick="go(4)" data-i="giftNext">Sovg‘alarni ochish 🎁</button></div>
+</main></section>
+
+<section class="scene" id="s4"><main class="card">
+<div class="kicker" data-i="giftK">04 · Kutilmagan sovg‘alar</div><h2 data-i="giftTitle">Siz uchun uchta sirli quti</h2><p class="lead" data-i="giftP">Har bir qutini bosing — ichida kichik bir tilak yashiringan.</p>
+<div class="gifts"><button class="gift" onclick="openGift(0)"><div class="giftbox"><i class="bow"></i></div><span data-i="gift1">Birinchi sovg‘a</span></button><button class="gift" onclick="openGift(1)"><div class="giftbox"><i class="bow"></i></div><span data-i="gift2">Ikkinchi sovg‘a</span></button><button class="gift" onclick="openGift(2)"><div class="giftbox"><i class="bow"></i></div><span data-i="gift3">Uchinchi sovg‘a</span></button></div>
+<div class="feedback" id="giftMsg" data-i="giftHint">Qutilardan birini tanlang 🎀</div>
+<div class="row"><button class="btn" onclick="go(5)" data-i="bouquetNext">Guldastani ko‘rish →</button></div>
+</main></section>
+
+<section class="scene" id="s5"><main class="card">
+<div class="kicker" data-i="bouquetK">05 · Sizga atab</div><h2 data-i="bouquetTitle">Siz uchun bir dasta atirgul</h2><div class="bouquet">💐</div>
+<div class="quotes"><div class="quote" data-i="quote1">Tabassumingiz har qanday kunni go‘zal qiladi.</div><div class="quote" data-i="quote2">Qalbingiz doimo bahordek bo‘lsin.</div><div class="quote" data-i="quote3">Orzularingiz birin-ketin gullab-yashnasin.</div><div class="quote" data-i="quote4">Sizga eng chiroyli kunlar yarashadi.</div></div>
+<div class="row"><button class="btn" onclick="go(6)" data-i="memoryNext">Xotiralar albomi →</button></div>
+</main></section>
+
+<section class="scene" id="s6"><main class="card">
+<div class="kicker" data-i="memoryK">06 · Chiroyli lahzalar</div><h2 data-i="memoryTitle">Kichik xotiralar albomi</h2><p class="lead" data-i="memoryP">Uchta surat tanlang va bu sahifani o‘zingizga xos qiling.</p>
+<div class="memory"><div class="photos"><div class="photo" id="ph0">🌸<br>Photo 01</div><div class="photo" id="ph1">🦋<br>Photo 02</div><div class="photo" id="ph2">♡<br>Photo 03</div></div><label class="upload"><span data-i="upload">Suratlar tanlash</span><input type="file" accept="image/*" multiple hidden onchange="addPhotos(event)"></label></div>
+<div class="row"><button class="btn" onclick="go(7)" data-i="letterNext">Maktubni o‘qish 💌</button></div>
+</main></section>
+
+<section class="scene" id="s7"><main class="card">
+<div class="kicker" data-i="letterK">07 · Yurakdan maktub</div><h2 data-i="letterTitle">Sizga atalgan samimiy so‘zlar</h2>
+<div class="letter"><h3 data-i="dear">Aziz Mohlarbegim, ♡</h3>
+<p data-i="letter1">Ba’zi insonlar hayotimizga oddiygina kirib keladi, ammo ularning borligi atrofdagi kunlarga o‘zgacha iliqlik qo‘shadi. Sizga ushbu kichik sahifani tayyorlashdan maqsadim — kuningizga ozgina bo‘lsa ham quvonch va tabassum ulashish.</p>
+<p data-i="letter2">Sizga mustahkam sog‘lik, ko‘ngil xotirjamligi, katta orzular va ularni amalga oshirish uchun kuch tilayman. Har bir yangi kuningiz yaxshi yangiliklar, samimiy insonlar va unutilmas lahzalarga boy bo‘lsin.</p>
+<p data-i="letter3">Hech qachon o‘zingizga bo‘lgan ishonchni yo‘qotmang. O‘zingizning betakrorligingizni qadrlang, orzularingiz sari dadil qadam tashlang va hayotdagi eng go‘zal imkoniyatlarga munosib ekaningizni unutmang.</p>
+<p data-i="letter4">Bu kichik syurpriz sizga yoqadi degan umiddaman. Doimo baxtli bo‘ling, Mohlarbegim. 🌷</p>
+<div class="sign"><span data-i="sincerely">Samimiyat bilan,</span><br>Mushfiq ♡</div></div>
+<div class="row"><button class="btn" onclick="go(8)" data-i="finalNext">Yakuniy sahifa ✨</button></div>
+</main></section>
+
+<section class="scene" id="s8"><main class="card">
+<div class="kicker" data-i="finalK">Kichik syurprizning yakuni</div><div class="heart">♡</div><p class="lead" data-i="finalP">Ushbu sahifaning eng muhim qahramoni...</p>
+<div class="finalname">Mohlarbegim<br><span style="font-size:.73em">Mahmudxonova</span></div><div class="ornament">🌹 ✨ 🦋</div>
+<p class="lead" data-i="wish">Hayotingiz mehr, omad, go‘zal xotiralar va cheksiz quvonchlarga to‘la bo‘lsin!</p>
+<p class="script" data-i="withLove">Eng yaxshi tilaklar bilan,</p><div class="finalname" style="font-size:clamp(48px,9vw,72px)">Mushfiq</div>
+<button class="btn light" onclick="go(0)" data-i="restart">Boshidan yana ko‘rish ↺</button>
+<div class="tiny">MADE WITH CARE · ♡</div>
+</main></section>
+
+<script>
+const T={
+uz:{
+welcomeK:'Siz uchun maxsus tayyorlandi',welcomeP:'Bu oddiy sahifa emas — kichik syurprizlar, qiziqarli savollar, sovg‘alar va samimiy tilaklardan iborat maxsus sayohat.',welcomeQ:'Tayyormisiz? Unda boshladik...',start:'Sayohatni boshlash ♡',
+meterK:'01 · Mehr o‘lchagichi',meterTitle:'Sizning mehr darajangiz qanday?',meterP:'Slayderni suring va mehr ko‘rsatkichini ko‘taring!',meterHint:'Boshlash uchun slayderni o‘ngga suring ♡',meterBtn:'Natijani ko‘rish',skip:'Keyingi',
+quizK:'02 · Qiziqarli mini-viktorina',quizTitle:'Kichik “this or that” sinovi!',quizP:'Har bir savolda o‘zingizga yoqqan javobni tanlang. Bu yerda noto‘g‘ri javob yo‘q!',quizHint:'Barcha savollarga javob bering.',quizBtn:'Javoblarni tekshirish',
+resultK:'03 · Sizning natijangiz',resultTitle:'Ajoyib tanlovlar!',resultP:'Sizning javoblaringiz juda o‘ziga xos!',resultQuote:'Har bir inson o‘ziga xos — aynan shu uni betakror qiladi.',giftNext:'Sovg‘alarni ochish 🎁',
+giftK:'04 · Kutilmagan sovg‘alar',giftTitle:'Siz uchun uchta sirli quti',giftP:'Har bir qutini bosing — ichida kichik bir tilak yashiringan.',gift1:'Birinchi sovg‘a',gift2:'Ikkinchi sovg‘a',gift3:'Uchinchi sovg‘a',giftHint:'Qutilardan birini tanlang 🎀',bouquetNext:'Guldastani ko‘rish →',
+bouquetK:'05 · Sizga atab',bouquetTitle:'Siz uchun bir dasta atirgul',quote1:'Tabassumingiz har qanday kunni go‘zal qiladi.',quote2:'Qalbingiz doimo bahordek bo‘lsin.',quote3:'Orzularingiz birin-ketin gullab-yashnasin.',quote4:'Sizga eng chiroyli kunlar yarashadi.',memoryNext:'Xotiralar albomi →',
+memoryK:'06 · Chiroyli lahzalar',memoryTitle:'Kichik xotiralar albomi',memoryP:'Uchta surat tanlang va bu sahifani o‘zingizga xos qiling.',upload:'Suratlar tanlash',letterNext:'Maktubni o‘qish 💌',
+letterK:'07 · Yurakdan maktub',letterTitle:'Sizga atalgan samimiy so‘zlar',dear:'Aziz Mohlarbegim, ♡',letter1:'Ba’zi insonlar hayotimizga oddiygina kirib keladi, ammo ularning borligi atrofdagi kunlarga o‘zgacha iliqlik qo‘shadi. Sizga ushbu kichik sahifani tayyorlashdan maqsadim — kuningizga ozgina bo‘lsa ham quvonch va tabassum ulashish.',letter2:'Sizga mustahkam sog‘lik, ko‘ngil xotirjamligi, katta orzular va ularni amalga oshirish uchun kuch tilayman. Har bir yangi kuningiz yaxshi yangiliklar, samimiy insonlar va unutilmas lahzalarga boy bo‘lsin.',letter3:'Hech qachon o‘zingizga bo‘lgan ishonchni yo‘qotmang. O‘zingizning betakrorligingizni qadrlang, orzularingiz sari dadil qadam tashlang va hayotdagi eng go‘zal imkoniyatlarga munosib ekaningizni unutmang.',letter4:'Bu kichik syurpriz sizga yoqadi degan umiddaman. Doimo baxtli bo‘ling, Mohlarbegim. 🌷',sincerely:'Samimiyat bilan,',finalNext:'Yakuniy sahifa ✨',
+finalK:'Kichik syurprizning yakuni',finalP:'Ushbu sahifaning eng muhim qahramoni...',wish:'Hayotingiz mehr, omad, go‘zal xotiralar va cheksiz quvonchlarga to‘la bo‘lsin!',withLove:'Eng yaxshi tilaklar bilan,',restart:'Boshidan yana ko‘rish ↺',
+q1:'Dam olish uchun qaysi joyni tanlaysiz?',a10:'Dengiz bo‘yi 🌊',a11:'Tog‘lar 🏔️',q2:'Qaysi fasl sizga ko‘proq yoqadi?',a20:'Bahor 🌸',a21:'Kuz 🍂',q3:'Mukammal kun qanday boshlanadi?',a30:'Mazali nonushta ☕',a31:'Yangi sarguzasht ✈️',q4:'Qaysi sovg‘a sizni xursand qiladi?',a40:'Kutilmagan maktub 💌',a41:'Chiroyli gullar 💐',q5:'Qaysi super kuchni tanlardingiz?',a50:'Vaqtni to‘xtatish ⏳',a51:'Dunyo bo‘ylab sayohat 🌍',
+meterMsgs:['Slayderni o‘ngga suring ♡','Mehr ko‘rsatkichi oshmoqda!','Qarang, qanday yoqimli natija!','Deyarli eng yuqori daraja!','100% — ajoyib! 💗'],
+giftMsgs:['Sizga quvonch va kulguga boy kunlar tilayman! 🎀','Har bir orzuingiz amalga oshsin! ✨','Siz doimo qadrlanishga loyiqsiz! 💗'],
+quizDone:'Barcha beshta savolga javob bering.',quizScore:'Sizning tanlovlaringiz juda ajoyib! 💗'
+},
+en:{
+welcomeK:'A little surprise made just for you',welcomeP:'This is not just a webpage — it is a little journey filled with surprises, fun questions, gifts and heartfelt wishes.',welcomeQ:'Are you ready? Then let’s begin...',start:'Begin the journey ♡',
+meterK:'01 · The affection meter',meterTitle:'How high is your affection level?',meterP:'Move the slider and watch the meter rise!',meterHint:'Slide to the right to get started ♡',meterBtn:'Reveal the result',skip:'Next',
+quizK:'02 · A fun little quiz',quizTitle:'A little “this or that” challenge!',quizP:'Choose the answer you like best for each question. There are no wrong answers here!',quizHint:'Answer all five questions.',quizBtn:'Check my answers',
+resultK:'03 · Your results',resultTitle:'Lovely choices!',resultP:'Your answers are wonderfully unique!',resultQuote:'Everyone is unique — and that is what makes them special.',giftNext:'Open your gifts 🎁',
+giftK:'04 · A little surprise',giftTitle:'Three mystery gift boxes',giftP:'Tap each box to reveal a little wish hidden inside.',gift1:'Gift one',gift2:'Gift two',gift3:'Gift three',giftHint:'Choose a gift box 🎀',bouquetNext:'See your bouquet →',
+bouquetK:'05 · Especially for you',bouquetTitle:'A bouquet of roses for you',quote1:'Your smile can make an ordinary day beautiful.',quote2:'May your heart always feel like spring.',quote3:'May your dreams blossom one by one.',quote4:'The loveliest days look good on you.',memoryNext:'Memory scrapbook →',
+memoryK:'06 · Beautiful moments',memoryTitle:'A little memory scrapbook',memoryP:'Choose three photos and make this page your own.',upload:'Choose photos',letterNext:'Read your letter 💌',
+letterK:'07 · A letter from the heart',letterTitle:'A few sincere words for you',dear:'Dear Mohlarbegim, ♡',letter1:'Some people enter our lives quietly, yet their presence brings a special warmth to ordinary days. I made this little page with one simple hope: to bring a little joy and a smile to your day.',letter2:'I wish you good health, peace of mind, wonderful ambitions and the courage to pursue them. May every new day bring good news, kind people and memories worth keeping.',letter3:'Never lose faith in yourself. Appreciate what makes you unique, take confident steps towards your dreams and remember that you deserve the good opportunities life has to offer.',letter4:'I hope this little surprise makes you smile. May happiness always find its way to you, Mohlarbegim. 🌷',sincerely:'With warm wishes,',finalNext:'The final page ✨',
+finalK:'The end of this little surprise',finalP:'The most important person on this page is...',wish:'May your life be filled with kindness, good fortune, beautiful memories and endless joy!',withLove:'With my very best wishes,',restart:'Experience it again ↺',
+q1:'Where would you choose to unwind?',a10:'By the sea 🌊',a11:'In the mountains 🏔️',q2:'Which season do you prefer?',a20:'Spring 🌸',a21:'Autumn 🍂',q3:'What makes a perfect start to the day?',a30:'A lovely breakfast ☕',a31:'A new adventure ✈️',q4:'Which gift would make you happiest?',a40:'A thoughtful letter 💌',a41:'Beautiful flowers 💐',q5:'Which superpower would you choose?',a50:'Stopping time ⏳',a51:'Travelling the world 🌍',
+meterMsgs:['Slide to the right ♡','The affection meter is rising!','What a lovely result!','Almost at the top!','100% — wonderful! 💗'],
+giftMsgs:['Wishing you days full of joy and laughter! 🎀','May all your dreams come true! ✨','You deserve to be appreciated every day! 💗'],
+quizDone:'Please answer all five questions.',quizScore:'Your choices are absolutely lovely! 💗'
+}};
+let lang='uz',current=0,answers={},opened=[false,false,false];
+function setLang(l){lang=l;document.documentElement.lang=l;document.getElementById('uz').classList.toggle('active',l==='uz');document.getElementById('en').classList.toggle('active',l==='en');document.querySelectorAll('[data-i]').forEach(el=>{let k=el.dataset.i;if(T[l][k])el.textContent=T[l][k]});renderQuiz();document.getElementById('meterMsg').textContent=T[l].meterHint;document.getElementById('giftMsg').textContent=T[l].giftHint;if(document.getElementById('quizMsg').dataset.done!=='1')document.getElementById('quizMsg').textContent=T[l].quizHint;}
+function go(n){document.getElementById('s'+current).classList.remove('active');current=n;document.getElementById('s'+current).classList.add('active');document.getElementById('progress').style.width=(n/8*100)+'%';window.scrollTo({top:0,behavior:'smooth'});}
+function meter(v){document.getElementById('score').textContent=v+'%';document.getElementById('needle').style.transform=`rotate(${-90+v*1.8}deg)`;let i=v<20?0:v<45?1:v<75?2:v<100?3:4;document.getElementById('meterMsg').textContent=T[lang].meterMsgs[i];document.getElementById('face').textContent=v<30?'૮ ˶ᵔ ᵕ ᵔ˶ ა':v<70?'૮₍ ˶•⤙•˶ ₎ა':'૮₍ ˃̵ᴗ˂̵ ₎ა';}
+function maxMeter(){document.getElementById('range').value=100;meter(100);setTimeout(()=>go(2),600)}
+const qs=[['q1','a10','a11'],['q2','a20','a21'],['q3','a30','a31'],['q4','a40','a41'],['q5','a50','a51']];
+function renderQuiz(){let root=document.getElementById('quiz');root.innerHTML='';qs.forEach((q,i)=>{let d=document.createElement('div');d.className='q';let st=document.createElement('strong');st.textContent=(i+1)+'. '+T[lang][q[0]];d.appendChild(st);let a=document.createElement('div');a.className='answers';q.slice(1).forEach((k,j)=>{let b=document.createElement('button');b.className='answer'+(answers[i]===j?' selected':'');b.textContent=T[lang][k];b.onclick=()=>{answers[i]=j;renderQuiz()};a.appendChild(b)});d.appendChild(a);root.appendChild(d)})}
+function submitQuiz(){if(Object.keys(answers).length!==5){document.getElementById('quizMsg').textContent=T[lang].quizDone;return}document.getElementById('quizScore').textContent='5 / 5';document.getElementById('resultText').textContent=T[lang].quizScore;document.getElementById('quizMsg').dataset.done='1';go(3)}
+function openGift(i){opened[i]=true;document.querySelectorAll('.giftbox')[i].style.transform='translateY(-8px) rotate(8deg)';document.querySelectorAll('.giftbox')[i].style.background='#f6bdca';document.getElementById('giftMsg').textContent=T[lang].giftMsgs[i]}
+function addPhotos(e){[...e.target.files].slice(0,3).forEach((f,i)=>{let u=URL.createObjectURL(f);document.getElementById('ph'+i).innerHTML='<img alt="Selected photo" src="'+u+'">'})}
+for(let i=0;i<24;i++){let p=document.createElement('span');p.className='particle';p.textContent=['♡','✿','✧','♥'][i%4];p.style.left=Math.random()*100+'%';p.style.animationDuration=(8+Math.random()*10)+'s';p.style.animationDelay=(-Math.random()*15)+'s';p.style.fontSize=(13+Math.random()*17)+'px';document.getElementById('sparkles').appendChild(p)}
+renderQuiz();
+</script></body></html>
